@@ -1,0 +1,205 @@
+{
+  "dataset_kind": "SAMPLE_PLACEHOLDERS_REPLACE_WITH_REAL_COURSE_MATERIAL",
+  "cases": [
+    {
+      "id": "T01",
+      "semester_order": 1,
+      "subject": "Biology",
+      "query": "Explain cell structure and genetics sample 0",
+      "expected_source_names": [
+        "sample_biology_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T02",
+      "semester_order": 2,
+      "subject": "Computer Science",
+      "query": "Explain sorting algorithms and data structures sample 1",
+      "expected_source_names": [
+        "sample_computer_science_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T03",
+      "semester_order": 3,
+      "subject": "Biology",
+      "query": "Explain cell structure and genetics sample 2",
+      "expected_source_names": [
+        "sample_biology_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T04",
+      "semester_order": 4,
+      "subject": "Computer Science",
+      "query": "Explain sorting algorithms and data structures sample 3",
+      "expected_source_names": [
+        "sample_computer_science_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T05",
+      "semester_order": 5,
+      "subject": "Biology",
+      "query": "Explain cell structure and genetics sample 4",
+      "expected_source_names": [
+        "sample_biology_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T06",
+      "semester_order": 6,
+      "subject": "Computer Science",
+      "query": "Explain sorting algorithms and data structures sample 5",
+      "expected_source_names": [
+        "sample_computer_science_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T07",
+      "semester_order": 7,
+      "subject": "Biology",
+      "query": "Explain cell structure and genetics sample 6",
+      "expected_source_names": [
+        "sample_biology_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T08",
+      "semester_order": 8,
+      "subject": "Computer Science",
+      "query": "Explain sorting algorithms and data structures sample 7",
+      "expected_source_names": [
+        "sample_computer_science_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T09",
+      "semester_order": 1,
+      "subject": "Biology",
+      "query": "Explain cell structure and genetics sample 8",
+      "expected_source_names": [
+        "sample_biology_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T10",
+      "semester_order": 2,
+      "subject": "Computer Science",
+      "query": "Explain sorting algorithms and data structures sample 9",
+      "expected_source_names": [
+        "sample_computer_science_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T11",
+      "semester_order": 3,
+      "subject": "Biology",
+      "query": "Explain cell structure and genetics sample 10",
+      "expected_source_names": [
+        "sample_biology_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T12",
+      "semester_order": 4,
+      "subject": "Computer Science",
+      "query": "Explain sorting algorithms and data structures sample 11",
+      "expected_source_names": [
+        "sample_computer_science_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T13",
+      "semester_order": 5,
+      "subject": "Biology",
+      "query": "Explain cell structure and genetics sample 12",
+      "expected_source_names": [
+        "sample_biology_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T14",
+      "semester_order": 6,
+      "subject": "Computer Science",
+      "query": "Explain sorting algorithms and data structures sample 13",
+      "expected_source_names": [
+        "sample_computer_science_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T15",
+      "semester_order": 7,
+      "subject": "Biology",
+      "query": "Explain cell structure and genetics sample 14",
+      "expected_source_names": [
+        "sample_biology_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T16",
+      "semester_order": 8,
+      "subject": "Computer Science",
+      "query": "Explain sorting algorithms and data structures sample 15",
+      "expected_source_names": [
+        "sample_computer_science_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T17",
+      "semester_order": 1,
+      "subject": "Biology",
+      "query": "Explain cell structure and genetics sample 16",
+      "expected_source_names": [
+        "sample_biology_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T18",
+      "semester_order": 2,
+      "subject": "Computer Science",
+      "query": "Explain sorting algorithms and data structures sample 17",
+      "expected_source_names": [
+        "sample_computer_science_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T19",
+      "semester_order": 3,
+      "subject": "Biology",
+      "query": "Explain cell structure and genetics sample 18",
+      "expected_source_names": [
+        "sample_biology_lecture.pdf"
+      ],
+      "sample": true
+    },
+    {
+      "id": "T20",
+      "semester_order": 4,
+      "subject": "Computer Science",
+      "query": "Explain sorting algorithms and data structures sample 19",
+      "expected_source_names": [
+        "sample_computer_science_lecture.pdf"
+      ],
+      "sample": true
+    }
+  ]
+}

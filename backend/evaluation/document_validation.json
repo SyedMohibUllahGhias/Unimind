@@ -1,0 +1,205 @@
+{
+  "dataset_kind": "SAMPLE_PLACEHOLDERS_REPLACE_WITH_REAL_COURSE_MATERIAL",
+  "cases": [
+    {
+      "id": "V01",
+      "selected_subject": "Biology",
+      "selected_semester": "Semester 1",
+      "outline": "Cell structure; genetics; ecosystems",
+      "document_text": "Biology lecture: cell structure, genetics and ecosystems. Semester 1.",
+      "expected_subject_match": true,
+      "expected_semester_match": true,
+      "sample": true
+    },
+    {
+      "id": "V02",
+      "selected_subject": "Computer Science",
+      "selected_semester": "Semester 2",
+      "outline": "Algorithms; data structures; databases",
+      "document_text": "Computer Science lecture: algorithms and data structures. Semester 2.",
+      "expected_subject_match": true,
+      "expected_semester_match": true,
+      "sample": true
+    },
+    {
+      "id": "V03",
+      "selected_subject": "Biology",
+      "selected_semester": "Semester 3",
+      "outline": "Cell structure; genetics; ecosystems",
+      "document_text": "Biology lecture: cell structure, genetics and ecosystems. Semester 1.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    },
+    {
+      "id": "V04",
+      "selected_subject": "Computer Science",
+      "selected_semester": "Semester 4",
+      "outline": "Algorithms; data structures; databases",
+      "document_text": "Computer Science lecture: algorithms and data structures. Semester 2.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    },
+    {
+      "id": "V05",
+      "selected_subject": "Biology",
+      "selected_semester": "Semester 5",
+      "outline": "Cell structure; genetics; ecosystems",
+      "document_text": "Biology lecture: cell structure, genetics and ecosystems. Semester 1.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    },
+    {
+      "id": "V06",
+      "selected_subject": "Computer Science",
+      "selected_semester": "Semester 6",
+      "outline": "Algorithms; data structures; databases",
+      "document_text": "Computer Science lecture: algorithms and data structures. Semester 2.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    },
+    {
+      "id": "V07",
+      "selected_subject": "Biology",
+      "selected_semester": "Semester 7",
+      "outline": "Cell structure; genetics; ecosystems",
+      "document_text": "Biology lecture: cell structure, genetics and ecosystems. Semester 1.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    },
+    {
+      "id": "V08",
+      "selected_subject": "Computer Science",
+      "selected_semester": "Semester 8",
+      "outline": "Algorithms; data structures; databases",
+      "document_text": "Computer Science lecture: algorithms and data structures. Semester 2.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    },
+    {
+      "id": "V09",
+      "selected_subject": "Biology",
+      "selected_semester": "Semester 1",
+      "outline": "Cell structure; genetics; ecosystems",
+      "document_text": "Biology lecture: cell structure, genetics and ecosystems. Semester 1.",
+      "expected_subject_match": true,
+      "expected_semester_match": true,
+      "sample": true
+    },
+    {
+      "id": "V10",
+      "selected_subject": "Computer Science",
+      "selected_semester": "Semester 2",
+      "outline": "Algorithms; data structures; databases",
+      "document_text": "Computer Science lecture: algorithms and data structures. Semester 2.",
+      "expected_subject_match": true,
+      "expected_semester_match": true,
+      "sample": true
+    },
+    {
+      "id": "V11",
+      "selected_subject": "Biology",
+      "selected_semester": "Semester 3",
+      "outline": "Cell structure; genetics; ecosystems",
+      "document_text": "Biology lecture: cell structure, genetics and ecosystems. Semester 1.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    },
+    {
+      "id": "V12",
+      "selected_subject": "Computer Science",
+      "selected_semester": "Semester 4",
+      "outline": "Algorithms; data structures; databases",
+      "document_text": "Computer Science lecture: algorithms and data structures. Semester 2.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    },
+    {
+      "id": "V13",
+      "selected_subject": "Biology",
+      "selected_semester": "Semester 5",
+      "outline": "Cell structure; genetics; ecosystems",
+      "document_text": "Biology lecture: cell structure, genetics and ecosystems. Semester 1.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    },
+    {
+      "id": "V14",
+      "selected_subject": "Computer Science",
+      "selected_semester": "Semester 6",
+      "outline": "Algorithms; data structures; databases",
+      "document_text": "Computer Science lecture: algorithms and data structures. Semester 2.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    },
+    {
+      "id": "V15",
+      "selected_subject": "Biology",
+      "selected_semester": "Semester 7",
+      "outline": "Cell structure; genetics; ecosystems",
+      "document_text": "Biology lecture: cell structure, genetics and ecosystems. Semester 1.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    },
+    {
+      "id": "V16",
+      "selected_subject": "Computer Science",
+      "selected_semester": "Semester 8",
+      "outline": "Algorithms; data structures; databases",
+      "document_text": "Computer Science lecture: algorithms and data structures. Semester 2.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    },
+    {
+      "id": "V17",
+      "selected_subject": "Biology",
+      "selected_semester": "Semester 1",
+      "outline": "Cell structure; genetics; ecosystems",
+      "document_text": "Biology lecture: cell structure, genetics and ecosystems. Semester 1.",
+      "expected_subject_match": true,
+      "expected_semester_match": true,
+      "sample": true
+    },
+    {
+      "id": "V18",
+      "selected_subject": "Computer Science",
+      "selected_semester": "Semester 2",
+      "outline": "Algorithms; data structures; databases",
+      "document_text": "Computer Science lecture: algorithms and data structures. Semester 2.",
+      "expected_subject_match": true,
+      "expected_semester_match": true,
+      "sample": true
+    },
+    {
+      "id": "V19",
+      "selected_subject": "Biology",
+      "selected_semester": "Semester 3",
+      "outline": "Cell structure; genetics; ecosystems",
+      "document_text": "Biology lecture: cell structure, genetics and ecosystems. Semester 1.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    },
+    {
+      "id": "V20",
+      "selected_subject": "Computer Science",
+      "selected_semester": "Semester 4",
+      "outline": "Algorithms; data structures; databases",
+      "document_text": "Computer Science lecture: algorithms and data structures. Semester 2.",
+      "expected_subject_match": true,
+      "expected_semester_match": false,
+      "sample": true
+    }
+  ]
+}

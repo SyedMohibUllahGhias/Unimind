@@ -1,0 +1,145 @@
+{
+  "dataset_kind": "SAMPLE_PLACEHOLDERS_REPLACE_WITH_REAL_COURSE_MATERIAL",
+  "cases": [
+    {
+      "id": "R01",
+      "input": "Please explain the approved lecture notes about topic 0",
+      "has_upload": false,
+      "expected_worker": "course_retrieval",
+      "sample": true
+    },
+    {
+      "id": "R02",
+      "input": "Hello, how are you?",
+      "has_upload": false,
+      "expected_worker": "none",
+      "sample": true
+    },
+    {
+      "id": "R03",
+      "input": "Check this lecture and tell me its topics",
+      "has_upload": true,
+      "expected_worker": "upload_validation",
+      "sample": true
+    },
+    {
+      "id": "R04",
+      "input": "Which semester is this from?",
+      "has_upload": false,
+      "expected_worker": "course_retrieval",
+      "sample": true
+    },
+    {
+      "id": "R05",
+      "input": "Please explain the approved lecture notes about topic 4",
+      "has_upload": false,
+      "expected_worker": "course_retrieval",
+      "sample": true
+    },
+    {
+      "id": "R06",
+      "input": "Hello, how are you?",
+      "has_upload": false,
+      "expected_worker": "none",
+      "sample": true
+    },
+    {
+      "id": "R07",
+      "input": "Check this lecture and tell me its topics",
+      "has_upload": true,
+      "expected_worker": "upload_validation",
+      "sample": true
+    },
+    {
+      "id": "R08",
+      "input": "Which semester is this from?",
+      "has_upload": false,
+      "expected_worker": "course_retrieval",
+      "sample": true
+    },
+    {
+      "id": "R09",
+      "input": "Please explain the approved lecture notes about topic 8",
+      "has_upload": false,
+      "expected_worker": "course_retrieval",
+      "sample": true
+    },
+    {
+      "id": "R10",
+      "input": "Hello, how are you?",
+      "has_upload": false,
+      "expected_worker": "none",
+      "sample": true
+    },
+    {
+      "id": "R11",
+      "input": "Check this lecture and tell me its topics",
+      "has_upload": true,
+      "expected_worker": "upload_validation",
+      "sample": true
+    },
+    {
+      "id": "R12",
+      "input": "Which semester is this from?",
+      "has_upload": false,
+      "expected_worker": "course_retrieval",
+      "sample": true
+    },
+    {
+      "id": "R13",
+      "input": "Please explain the approved lecture notes about topic 12",
+      "has_upload": false,
+      "expected_worker": "course_retrieval",
+      "sample": true
+    },
+    {
+      "id": "R14",
+      "input": "Hello, how are you?",
+      "has_upload": false,
+      "expected_worker": "none",
+      "sample": true
+    },
+    {
+      "id": "R15",
+      "input": "Check this lecture and tell me its topics",
+      "has_upload": true,
+      "expected_worker": "upload_validation",
+      "sample": true
+    },
+    {
+      "id": "R16",
+      "input": "Which semester is this from?",
+      "has_upload": false,
+      "expected_worker": "course_retrieval",
+      "sample": true
+    },
+    {
+      "id": "R17",
+      "input": "Please explain the approved lecture notes about topic 16",
+      "has_upload": false,
+      "expected_worker": "course_retrieval",
+      "sample": true
+    },
+    {
+      "id": "R18",
+      "input": "Hello, how are you?",
+      "has_upload": false,
+      "expected_worker": "none",
+      "sample": true
+    },
+    {
+      "id": "R19",
+      "input": "Check this lecture and tell me its topics",
+      "has_upload": true,
+      "expected_worker": "upload_validation",
+      "sample": true
+    },
+    {
+      "id": "R20",
+      "input": "Which semester is this from?",
+      "has_upload": false,
+      "expected_worker": "course_retrieval",
+      "sample": true
+    }
+  ]
+}
